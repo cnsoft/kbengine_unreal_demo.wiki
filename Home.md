@@ -6,7 +6,7 @@ create first page here.
 
 First let me summary something will be done in the future of this project.
 
-1. create unreal plugin for libkbeclent 
+1. create unreal plugin for libkbeclient 
 2. debug chat demo based on unreal engine 
    (Empty client with chat message shown is enough!) 
 
