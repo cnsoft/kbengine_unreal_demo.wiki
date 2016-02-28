@@ -15,3 +15,4 @@ Environment
  2. unreal engine source code should not be included here. 
  3. vs2015 update 1 windows10 first. mac osx later? 
  4. push code to github and coding together.
+ 5. invite some guys help the project. 
