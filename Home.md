@@ -13,4 +13,5 @@ First let me summary something will be done in the future of this project.
 Environment
  1. setup the test server provided by ucloud.cn
  2. unreal engine source code should not be included here. 
- 3. vs2015 windows10 first. macosx later? 
+ 3. vs2015 update 1 windows10 first. mac osx later? 
+ 4. push code to github and coding together.
